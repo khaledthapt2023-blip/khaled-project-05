@@ -1,19 +1,30 @@
-# khaled-project-05
-project for data analysis by MySQL
-There are the Recomendition
-/*
--- Recomendition
-city 1: pune 
-	1.Avg rent per cx is very less,
-	2.highest total revenue ,
-	3.avg_sale_per cx is also high 
+# ☕ Coffee Shop Sales Analysis — SQL
 
-city 2: Delhi
-	1.Highest estimated coffee consumer which 7.7M,
-    2.Highest total cx which is 68,
-    3.Avg rent per cx 330 ( still under 500 ),
-    
-city 3: jaipur
-	1.Highest cx no,
-    2.Avg rent per cx is very less which is 156,
-    3.Avg sale per cx is better which at 11.6k
+## 📌 Project Overview
+This project focuses on designing a relational database and performing data analysis for a growing coffee shop chain (`monday_coffee_db`). The analysis evaluates sales revenue, customer density, product performance, and operational rents across multiple major cities to deliver strategic business growth recommendations.
+
+## 🎯 Business Questions Answered
+- How should the database schema be structured to handle cities, customers, products, and sales transactions seamlessly?
+- Which cities exhibit the highest consumer volume and coffee sales revenue?
+- How does the estimated rent cost impact the average sales performance per customer across locations?
+- What are the concrete expansion recommendations based on data insights?
+
+## 🛠️ Tools Used
+- **Database Engine**: MySQL
+- **Design Tool**: MySQL Workbench (EER Diagram Modeling)
+- **Language**: SQL (Data Definition & Advanced Querying)
+
+## 💡 Key Insights & Recommendations
+- **Pune**: Highly recommended expansion city. Features the lowest average rent cost per customer combined with high total revenue and exceptional average sales volumes.
+- **Delhi**: Holds the highest estimated coffee consumer base at **7.7M** with **68** total customers in the database, maintaining steady average rent figures.
+- **Jaipur**: Records the highest total customer count with strong average sales per customer (**$11.6K**), making it a highly profitable operational zone despite moderate rent costs.
+
+## 📁 Files
+- `project 01.mwb`: Core MySQL Workbench model containing tables and schema structure
+- `eer_diagram.png`: Database schema structure and table relationships visual
+
+## 📷 Database Schema (EER Diagram)
+![EER Diagram](eer_diagram.png)
+
+## 🔗 Connect with Me
+[LinkedIn](https://linkedin.com)
